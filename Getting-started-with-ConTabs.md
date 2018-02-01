@@ -18,7 +18,7 @@ ConTabs works by accepting an `IEnumerable` of your data type, so you'll first n
 
 Turning your list into a table, can be as simple as:
 
-```
+```C#
 var table = Table<Planet>.Create(Planets);
 Console.WriteLine(table.ToString());
 ```
