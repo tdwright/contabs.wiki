@@ -1,9 +1,9 @@
 ## Documentation topics
-1. [Getting started](Getting-started-with-ConTabs)
-2. [Using styles](Styling-your-table)
-3. [Hiding, naming, and ordering columns](Working-with-columns)
-4. [Format strings and alignment](Format-strings-and-alignment)
-5. [Long strings](Handling-long-strings)
+1. [Getting started](1.-Getting-started-with-ConTabs)
+2. [Using styles](2.-Styling-your-table)
+3. [Hiding, naming, and ordering columns](3.-Working-with-columns)
+4. [Format strings and alignment](4.-Format-strings-and-alignment)
+5. [Long strings](5.-Handling-long-strings)
 
 ## Quick links
 * [NuGet package](https://www.nuget.org/packages/ConTabs.tdwright)
