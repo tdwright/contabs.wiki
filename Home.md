@@ -4,6 +4,7 @@
 3. [Hiding, naming, and ordering columns](3.-Working-with-columns)
 4. [Format strings and alignment](4.-Format-strings-and-alignment)
 5. [Long strings](5.-Handling-long-strings)
+6. [Generated columns](6.-GeneratingColumns)
 
 ## Quick links
 * [NuGet package](https://www.nuget.org/packages/ConTabs.tdwright)
